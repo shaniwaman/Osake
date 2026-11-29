@@ -1,0 +1,47 @@
+{
+    "id": "ebad53ac-50a9-494e-a94f-b628d1b5a5a5",
+    "brand": "N-888",
+    "rating": 3.0,
+    "date": "2026-11-29",
+    "sweetnessDryness": -0.42032313346862793,
+    "richnessLightness": -0.12942183017730713,
+    "fruity": 0,
+    "sweetness": 0,
+    "place": "",
+    "comment": "",
+    "category": "Sake",
+    "subCategory": "吟醸",
+    "origin": "新潟",
+    "alcoholPercent": 15.0,
+    "volumeMl": 720,
+    "images": [
+        "ebad53ac-50a9-494e-a94f-b628d1b5a5a5_0.jpg",
+        "ebad53ac-50a9-494e-a94f-b628d1b5a5a5_1.jpg",
+        "ebad53ac-50a9-494e-a94f-b628d1b5a5a5_2.jpg"
+    ],
+    "janCode": "",
+    "ecItems": [
+        {
+            "provider": "Rakuten",
+            "price": 1980,
+            "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tdy4o.euhkm64b.g00tdy4o.euhkn454/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffirst19782012%2F1002055%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffirst19782012%2Fi%2F10019239%2F&rafcid=wsc_i_is_f3345557-b8cd-4450-b856-3a4f1929fdf0",
+            "iconUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/first19782012/cabinet/item/nihonshu/nihonshu_3/1002055.jpg?_ex=128x128"
+        },
+        {
+            "provider": "Yahoo",
+            "price": 1980,
+            "productUrl": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3782914&pid=892716091&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhonmaruya%2Fs-003564.html",
+            "iconUrl": "https://item-shopping.c.yimg.jp/i/j/honmaruya_s-003564"
+        },
+        {
+            "provider": "Amazon",
+            "price": 0,
+            "productUrl": "https://www.amazon.co.jp/s?k=N-888&tag=sotafactory-22",
+            "iconUrl": ""
+        }
+    ],
+    "createdAt": "2026-11-29T01:31:40Z",
+    "updatedAt": "2026-11-29T01:31:40Z",
+    "deleted": false,
+    "deletedAt": ""
+}
