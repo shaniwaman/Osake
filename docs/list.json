@@ -296,20 +296,6 @@
             "deleted": false
         },
         {
-            "id": "f776c472-5c2b-4155-8570-5e710c95e7c1",
-            "brand": "鳳麟",
-            "rating": 5.0,
-            "date": "2026-10-11",
-            "category": "Sake",
-            "sweetnessDryness": 0.14,
-            "richnessLightness": 0.49,
-            "fruity": 0,
-            "sweetness": 0,
-            "thumb": "f776c472-5c2b-4155-8570-5e710c95e7c1_0.jpg",
-            "updatedAt": "2026-11-28T22:52:15Z",
-            "deleted": false
-        },
-        {
             "id": "b1a470dd-ff82-47c9-90c0-8ece8f437a70",
             "brand": "川越のおさけ",
             "rating": 2.5,
@@ -531,20 +517,6 @@
             "sweetness": -2,
             "thumb": "db61c174-2da1-4e7b-8487-249616cb4e8f_0.jpg",
             "updatedAt": "2026-10-11T11:24:06Z",
-            "deleted": false
-        },
-        {
-            "id": "5bcd86a1-029a-42be-872d-f978a721300b",
-            "brand": "澪　mio  洋梨のような香り",
-            "rating": 4.0,
-            "date": "2026-10-12",
-            "category": "Sake",
-            "sweetnessDryness": 0.3975297212600708,
-            "richnessLightness": -0.28375381231307983,
-            "fruity": 3,
-            "sweetness": 3,
-            "thumb": "5bcd86a1-029a-42be-872d-f978a721300b_0.jpg",
-            "updatedAt": "2026-11-28T22:47:39Z",
             "deleted": false
         },
         {
@@ -1147,6 +1119,48 @@
             "sweetness": 2,
             "thumb": "aed2ae7e-ff61-470f-b2a5-67bf6c9cf759_0.jpg",
             "updatedAt": "2026-11-28T13:22:46Z",
+            "deleted": false
+        },
+        {
+            "id": "ebad53ac-50a9-494e-a94f-b628d1b5a5a5",
+            "brand": "N-888",
+            "rating": 3.0,
+            "date": "2026-11-29",
+            "category": "Sake",
+            "sweetnessDryness": -0.42032313346862793,
+            "richnessLightness": -0.12942183017730713,
+            "fruity": 0,
+            "sweetness": 0,
+            "thumb": "ebad53ac-50a9-494e-a94f-b628d1b5a5a5_0.jpg",
+            "updatedAt": "2026-11-29T01:31:40Z",
+            "deleted": false
+        },
+        {
+            "id": "f776c472-5c2b-4155-8570-5e710c95e7c1",
+            "brand": "鳳麟",
+            "rating": 5.0,
+            "date": "2026-10-11",
+            "category": "Sake",
+            "sweetnessDryness": 0.14000000059604645,
+            "richnessLightness": 0.49000000953674316,
+            "fruity": 0,
+            "sweetness": 0,
+            "thumb": "f776c472-5c2b-4155-8570-5e710c95e7c1_0.jpg",
+            "updatedAt": "2026-11-28T22:52:15Z",
+            "deleted": false
+        },
+        {
+            "id": "5bcd86a1-029a-42be-872d-f978a721300b",
+            "brand": "澪　mio  洋梨のような香り",
+            "rating": 4.0,
+            "date": "2026-10-12",
+            "category": "Sake",
+            "sweetnessDryness": 0.3975297212600708,
+            "richnessLightness": -0.28375381231307983,
+            "fruity": 3,
+            "sweetness": 3,
+            "thumb": "5bcd86a1-029a-42be-872d-f978a721300b_0.jpg",
+            "updatedAt": "2026-11-28T22:47:39Z",
             "deleted": false
         }
     ],
