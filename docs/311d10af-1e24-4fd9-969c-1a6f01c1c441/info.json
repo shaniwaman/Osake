@@ -1,0 +1,47 @@
+{
+    "id": "311d10af-1e24-4fd9-969c-1a6f01c1c441",
+    "brand": "たゆたいしっぷ",
+    "rating": 3.0,
+    "date": "2026-11-29",
+    "sweetnessDryness": 0.17467284202575684,
+    "richnessLightness": 0.10606741905212402,
+    "fruity": 0,
+    "sweetness": 0,
+    "place": "",
+    "comment": "",
+    "category": "Sake",
+    "subCategory": "純米酒",
+    "origin": "",
+    "alcoholPercent": 13.0,
+    "volumeMl": 300,
+    "images": [
+        "311d10af-1e24-4fd9-969c-1a6f01c1c441_0.jpg",
+        "311d10af-1e24-4fd9-969c-1a6f01c1c441_1.jpg",
+        "311d10af-1e24-4fd9-969c-1a6f01c1c441_2.jpg"
+    ],
+    "janCode": "",
+    "ecItems": [
+        {
+            "provider": "Rakuten",
+            "price": 341,
+            "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qyewo.euhkm1f6.g00qyewo.euhkn9cc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fk-meisyukan-rmarket%2Fsyu006krzdk180k%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fk-meisyukan-rmarket%2Fi%2F10000986%2F&rafcid=wsc_i_is_f3345557-b8cd-4450-b856-3a4f1929fdf0",
+            "iconUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/k-meisyukan-rmarket/cabinet/syuseisyu/03256781/03340407/imgrc0121885327.jpg?_ex=128x128"
+        },
+        {
+            "provider": "Yahoo",
+            "price": 1650,
+            "productUrl": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3782914&pid=892716091&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmatsumotoya%2Fkz-0064.html",
+            "iconUrl": "https://item-shopping.c.yimg.jp/i/j/matsumotoya_kz-0064"
+        },
+        {
+            "provider": "Amazon",
+            "price": 0,
+            "productUrl": "https://www.amazon.co.jp/s?k=%e3%81%9f%e3%82%86%e3%81%9f%e3%81%84%e3%81%97%e3%81%a3%e3%81%b7&tag=sotafactory-22",
+            "iconUrl": ""
+        }
+    ],
+    "createdAt": "2026-11-29T09:46:07Z",
+    "updatedAt": "2026-11-29T09:46:07Z",
+    "deleted": false,
+    "deletedAt": ""
+}
