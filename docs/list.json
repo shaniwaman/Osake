@@ -1169,12 +1169,12 @@
             "rating": 3.0,
             "date": "2026-11-29",
             "category": "Sake",
-            "sweetnessDryness": 0.17467284202575684,
-            "richnessLightness": 0.10606741905212402,
+            "sweetnessDryness": -0.04,
+            "richnessLightness": 0.15,
             "fruity": 0,
             "sweetness": 0,
             "thumb": "311d10af-1e24-4fd9-969c-1a6f01c1c441_0.jpg",
-            "updatedAt": "2026-11-29T09:46:07Z",
+            "updatedAt": "2026-12-02T13:28:21Z",
             "deleted": false
         }
     ],
