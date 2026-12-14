@@ -3,10 +3,10 @@
     "brand": "松の司　純米吟醸",
     "rating": 3.5,
     "date": "2026-12-05",
-    "sweetnessDryness": 0.5148229598999023,
-    "richnessLightness": 0.20774030685424805,
+    "sweetnessDryness": -0.06631118059158325,
+    "richnessLightness": 0.2502725124359131,
     "fruity": 1,
-    "sweetness": 2,
+    "sweetness": -1,
     "place": "",
     "comment": "",
     "category": "Sake",
@@ -41,7 +41,7 @@
         }
     ],
     "createdAt": "2026-12-05T13:02:45Z",
-    "updatedAt": "2026-12-05T13:02:45Z",
+    "updatedAt": "2026-12-06T04:03:30Z",
     "deleted": false,
     "deletedAt": ""
 }
