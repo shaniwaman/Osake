@@ -172,7 +172,7 @@
         {
             "id": "118c74f8-9bb3-40a4-9008-31dbda5eca79",
             "brand": "絹の雫　にごり",
-            "rating": 3.0,
+            "rating": 3.5,
             "date": "2026-10-02",
             "category": "Sake",
             "sweetnessDryness": 0.18960106372833252,
@@ -180,7 +180,7 @@
             "fruity": 2,
             "sweetness": 3,
             "thumb": "118c74f8-9bb3-40a4-9008-31dbda5eca79_0.jpg",
-            "updatedAt": "2026-11-12T13:49:14Z",
+            "updatedAt": "2026-12-11T12:14:48Z",
             "deleted": false
         },
         {
@@ -1169,12 +1169,12 @@
             "rating": 3.5,
             "date": "2026-12-05",
             "category": "Sake",
-            "sweetnessDryness": 0.5148229598999023,
-            "richnessLightness": 0.20774030685424805,
+            "sweetnessDryness": -0.06631118059158325,
+            "richnessLightness": 0.2502725124359131,
             "fruity": 1,
-            "sweetness": 2,
+            "sweetness": -1,
             "thumb": "7f9a78a3-26d2-4125-88c6-4093239be082_0.jpg",
-            "updatedAt": "2026-12-05T13:02:45Z",
+            "updatedAt": "2026-12-06T04:03:30Z",
             "deleted": false
         },
         {
@@ -1189,6 +1189,34 @@
             "sweetness": 0,
             "thumb": "311d10af-1e24-4fd9-969c-1a6f01c1c441_0.jpg",
             "updatedAt": "2026-12-02T13:28:21Z",
+            "deleted": false
+        },
+        {
+            "id": "72216b0c-d157-4522-a3b3-b94da557f319",
+            "brand": "松の司　純米吟醸",
+            "rating": 3.0,
+            "date": "2026-12-06",
+            "category": "Sake",
+            "sweetnessDryness": 0.016860246658325195,
+            "richnessLightness": 0.37624406814575195,
+            "fruity": 1,
+            "sweetness": -1,
+            "thumb": "72216b0c-d157-4522-a3b3-b94da557f319_0.jpg",
+            "updatedAt": "2026-12-06T04:03:43Z",
+            "deleted": true
+        },
+        {
+            "id": "830a144d-8ece-4d67-90af-0f324c4ae4e7",
+            "brand": "高千代　MISTIC PURPLE",
+            "rating": 4.5,
+            "date": "2026-12-14",
+            "category": "Sake",
+            "sweetnessDryness": 0.25677812099456787,
+            "richnessLightness": 0.26991140842437744,
+            "fruity": 2,
+            "sweetness": 3,
+            "thumb": "830a144d-8ece-4d67-90af-0f324c4ae4e7_0.jpg",
+            "updatedAt": "2026-12-14T12:32:13Z",
             "deleted": false
         }
     ],
