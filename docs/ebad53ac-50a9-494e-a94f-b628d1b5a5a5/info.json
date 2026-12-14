@@ -1,14 +1,14 @@
 {
     "id": "ebad53ac-50a9-494e-a94f-b628d1b5a5a5",
     "brand": "N-888",
-    "rating": 3.0,
+    "rating": 4.0,
     "date": "2026-11-29",
     "sweetnessDryness": -0.42032313346862793,
     "richnessLightness": -0.12942183017730713,
     "fruity": 0,
     "sweetness": 0,
     "place": "",
-    "comment": "",
+    "comment": "白ワイン風",
     "category": "Sake",
     "subCategory": "吟醸",
     "origin": "新潟",
@@ -41,7 +41,7 @@
         }
     ],
     "createdAt": "2026-11-29T01:31:40Z",
-    "updatedAt": "2026-11-29T01:31:40Z",
+    "updatedAt": "2026-12-14T12:34:37Z",
     "deleted": false,
     "deletedAt": ""
 }
