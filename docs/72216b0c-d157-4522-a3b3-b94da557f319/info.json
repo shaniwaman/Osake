@@ -1,0 +1,35 @@
+{
+    "id": "72216b0c-d157-4522-a3b3-b94da557f319",
+    "brand": "松の司　純米吟醸",
+    "rating": 3.0,
+    "date": "2026-12-06",
+    "sweetnessDryness": 0.016860246658325195,
+    "richnessLightness": 0.37624406814575195,
+    "fruity": 1,
+    "sweetness": -1,
+    "place": "",
+    "comment": "",
+    "category": "Sake",
+    "subCategory": "純米吟醸",
+    "origin": "",
+    "alcoholPercent": 15.0,
+    "volumeMl": 720,
+    "images": [
+        "72216b0c-d157-4522-a3b3-b94da557f319_0.jpg",
+        "72216b0c-d157-4522-a3b3-b94da557f319_1.jpg",
+        "72216b0c-d157-4522-a3b3-b94da557f319_2.jpg"
+    ],
+    "janCode": "4560251005514",
+    "ecItems": [
+        {
+            "provider": "Amazon",
+            "price": 0,
+            "productUrl": "https://www.amazon.co.jp/s?k=4560251005514&tag=sotafactory-22",
+            "iconUrl": ""
+        }
+    ],
+    "createdAt": "2026-12-06T04:02:55Z",
+    "updatedAt": "2026-12-06T04:03:43Z",
+    "deleted": true,
+    "deletedAt": "2026-12-06T04:03:43Z"
+}
