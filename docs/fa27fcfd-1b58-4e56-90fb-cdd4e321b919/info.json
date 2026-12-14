@@ -1,6 +1,6 @@
 {
     "id": "fa27fcfd-1b58-4e56-90fb-cdd4e321b919",
-    "brand": "渡辺酒造店 蓬莱 S蓬莱ナイトフィーバー",
+    "brand": "渡辺酒造店 蓬莱 ナイトフィーバー",
     "rating": 3.5,
     "date": "2026-10-02",
     "sweetnessDryness": 0.10642969608306885,
@@ -41,7 +41,7 @@
         }
     ],
     "createdAt": "2026-10-01T23:14:28Z",
-    "updatedAt": "2026-10-01T23:14:58Z",
+    "updatedAt": "2026-12-14T12:36:15Z",
     "deleted": false,
     "deletedAt": ""
 }
