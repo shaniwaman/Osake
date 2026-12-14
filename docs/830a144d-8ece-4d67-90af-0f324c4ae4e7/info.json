@@ -1,0 +1,33 @@
+{
+    "id": "830a144d-8ece-4d67-90af-0f324c4ae4e7",
+    "brand": "高千代　MISTIC PURPLE",
+    "rating": 4.5,
+    "date": "2026-12-14",
+    "sweetnessDryness": 0.25677812099456787,
+    "richnessLightness": 0.26991140842437744,
+    "fruity": 2,
+    "sweetness": 3,
+    "place": "恵那",
+    "comment": "シュワシュワ",
+    "category": "Sake",
+    "subCategory": "純米吟醸",
+    "origin": "",
+    "alcoholPercent": 0.0,
+    "volumeMl": 0,
+    "images": [
+        "830a144d-8ece-4d67-90af-0f324c4ae4e7_0.jpg"
+    ],
+    "janCode": "",
+    "ecItems": [
+        {
+            "provider": "Amazon",
+            "price": 0,
+            "productUrl": "https://www.amazon.co.jp/s?k=%e9%ab%98%e5%8d%83%e4%bb%a3%e3%80%80MISTIC+PURPLE&tag=sotafactory-22",
+            "iconUrl": ""
+        }
+    ],
+    "createdAt": "2026-12-14T12:32:13Z",
+    "updatedAt": "2026-12-14T12:32:13Z",
+    "deleted": false,
+    "deletedAt": ""
+}
