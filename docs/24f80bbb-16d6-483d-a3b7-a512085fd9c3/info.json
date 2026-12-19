@@ -1,0 +1,47 @@
+{
+    "id": "24f80bbb-16d6-483d-a3b7-a512085fd9c3",
+    "brand": "笑四季 モンスーン 山田錦 貴醸酒 古式生もと 720ml 火入れ 笑四季酒造 日本酒 滋賀県 地酒 【クール便指定】",
+    "rating": 4.0,
+    "date": "2026-12-19",
+    "sweetnessDryness": 0.28876709938049316,
+    "richnessLightness": 0.3140723705291748,
+    "fruity": 2,
+    "sweetness": 2,
+    "place": "",
+    "comment": "",
+    "category": "Sake",
+    "subCategory": "大吟醸",
+    "origin": "17",
+    "alcoholPercent": 0.0,
+    "volumeMl": 720,
+    "images": [
+        "24f80bbb-16d6-483d-a3b7-a512085fd9c3_0.jpg",
+        "24f80bbb-16d6-483d-a3b7-a512085fd9c3_1.jpg",
+        "24f80bbb-16d6-483d-a3b7-a512085fd9c3_2.jpg"
+    ],
+    "janCode": "4994015005784",
+    "ecItems": [
+        {
+            "provider": "Rakuten",
+            "price": 2750,
+            "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s9evo.euhkmaa8.g00s9evo.euhkneb0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsake-mie%2Femishiki-mon-ya-720%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsake-mie%2Fi%2F10002372%2F&rafcid=wsc_i_is_f3345557-b8cd-4450-b856-3a4f1929fdf0",
+            "iconUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/sake-mie/cabinet/kengaishu/emishiki/emishiki-mon-ya-01.jpg?_ex=128x128"
+        },
+        {
+            "provider": "Yahoo",
+            "price": 2750,
+            "productUrl": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3782914&pid=892716091&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjizake-mie%2Femishiki-mon-ya-720.html",
+            "iconUrl": "https://item-shopping.c.yimg.jp/i/j/jizake-mie_emishiki-mon-ya-720"
+        },
+        {
+            "provider": "Amazon",
+            "price": 0,
+            "productUrl": "https://www.amazon.co.jp/s?k=4994015005784&tag=sotafactory-22",
+            "iconUrl": ""
+        }
+    ],
+    "createdAt": "2026-12-19T14:23:05Z",
+    "updatedAt": "2026-12-19T14:23:05Z",
+    "deleted": false,
+    "deletedAt": ""
+}
