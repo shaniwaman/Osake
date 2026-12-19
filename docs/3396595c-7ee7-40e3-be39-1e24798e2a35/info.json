@@ -1,0 +1,47 @@
+{
+    "id": "3396595c-7ee7-40e3-be39-1e24798e2a35",
+    "brand": "日本酒 爆買 お酒 ギフト プレゼント 白瀧酒造 上善如水スパークリング 360ml 汎用化粧箱付き",
+    "rating": 3.0,
+    "date": "2026-12-19",
+    "sweetnessDryness": -0.3744722008705139,
+    "richnessLightness": -0.2569373846054077,
+    "fruity": -1,
+    "sweetness": -1,
+    "place": "",
+    "comment": "",
+    "category": "Sake",
+    "subCategory": "純米大吟醸",
+    "origin": "",
+    "alcoholPercent": 0.0,
+    "volumeMl": 360,
+    "images": [
+        "3396595c-7ee7-40e3-be39-1e24798e2a35_0.jpg",
+        "3396595c-7ee7-40e3-be39-1e24798e2a35_1.jpg",
+        "3396595c-7ee7-40e3-be39-1e24798e2a35_2.jpg"
+    ],
+    "janCode": "4980573305305",
+    "ecItems": [
+        {
+            "provider": "Rakuten",
+            "price": 924,
+            "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qt79o.euhkmf0f.g00qt79o.euhkn999/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjozen%2F504115%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjozen%2Fi%2F10000280%2F&rafcid=wsc_i_is_f3345557-b8cd-4450-b856-3a4f1929fdf0",
+            "iconUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/jozen/cabinet/sake/504115/240728_01_logo.jpg?_ex=128x128"
+        },
+        {
+            "provider": "Yahoo",
+            "price": 1034,
+            "productUrl": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3782914&pid=892716091&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fminatoya%2F5041150.html",
+            "iconUrl": "https://item-shopping.c.yimg.jp/i/j/minatoya_5041150"
+        },
+        {
+            "provider": "Amazon",
+            "price": 0,
+            "productUrl": "https://www.amazon.co.jp/s?k=4980573305305&tag=sotafactory-22",
+            "iconUrl": ""
+        }
+    ],
+    "createdAt": "2026-12-19T14:23:40Z",
+    "updatedAt": "2026-12-19T14:23:40Z",
+    "deleted": false,
+    "deletedAt": ""
+}
