@@ -1246,6 +1246,48 @@
             "thumb": "3396595c-7ee7-40e3-be39-1e24798e2a35_0.jpg",
             "updatedAt": "2026-12-19T14:23:40Z",
             "deleted": false
+        },
+        {
+            "id": "eb19e734-034f-42bb-b750-ab1672ff46ae",
+            "brand": "彩華　冬吟醸",
+            "rating": 3.5,
+            "date": "2026-12-24",
+            "category": "Sake",
+            "sweetnessDryness": -0.20493030548095703,
+            "richnessLightness": 0.21828734874725342,
+            "fruity": 1,
+            "sweetness": -2,
+            "thumb": "eb19e734-034f-42bb-b750-ab1672ff46ae_0.jpg",
+            "updatedAt": "2026-12-23T21:38:04Z",
+            "deleted": false
+        },
+        {
+            "id": "f1460669-cc99-4cf6-ba2e-cda8e24b1cdd",
+            "brand": "東龍　秘蔵　山廃仕込み",
+            "rating": 3.0,
+            "date": "2026-12-24",
+            "category": "Sake",
+            "sweetnessDryness": 0.0,
+            "richnessLightness": 0.0,
+            "fruity": 0,
+            "sweetness": 0,
+            "thumb": "f1460669-cc99-4cf6-ba2e-cda8e24b1cdd_0.jpg",
+            "updatedAt": "2026-12-23T21:37:25Z",
+            "deleted": false
+        },
+        {
+            "id": "cff8d42d-a3f7-4cc4-9806-6149e76ec8e6",
+            "brand": "勲碧　純米無濾過生原酒",
+            "rating": 4.0,
+            "date": "2026-12-24",
+            "category": "Sake",
+            "sweetnessDryness": 0.0,
+            "richnessLightness": 0.0,
+            "fruity": 2,
+            "sweetness": -2,
+            "thumb": "cff8d42d-a3f7-4cc4-9806-6149e76ec8e6_0.jpg",
+            "updatedAt": "2026-12-23T21:40:53Z",
+            "deleted": false
         }
     ],
     "purged": [
