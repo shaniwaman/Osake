@@ -1,0 +1,34 @@
+{
+    "id": "f1460669-cc99-4cf6-ba2e-cda8e24b1cdd",
+    "brand": "東龍　秘蔵　山廃仕込み",
+    "rating": 3.0,
+    "date": "2026-12-24",
+    "sweetnessDryness": 0.0,
+    "richnessLightness": 0.0,
+    "fruity": 0,
+    "sweetness": 0,
+    "place": "",
+    "comment": "",
+    "category": "Sake",
+    "subCategory": "吟醸",
+    "origin": "",
+    "alcoholPercent": 15.0,
+    "volumeMl": 720,
+    "images": [
+        "f1460669-cc99-4cf6-ba2e-cda8e24b1cdd_0.jpg",
+        "f1460669-cc99-4cf6-ba2e-cda8e24b1cdd_1.jpg"
+    ],
+    "janCode": "",
+    "ecItems": [
+        {
+            "provider": "Amazon",
+            "price": 0,
+            "productUrl": "https://www.amazon.co.jp/s?k=%e6%9d%b1%e9%be%8d%e3%80%80%e7%a7%98%e8%94%b5%e3%80%80%e5%b1%b1%e5%bb%83%e4%bb%95%e8%be%bc%e3%81%bf&tag=sotafactory-22",
+            "iconUrl": ""
+        }
+    ],
+    "createdAt": "2026-12-23T21:37:25Z",
+    "updatedAt": "2026-12-23T21:37:25Z",
+    "deleted": false,
+    "deletedAt": ""
+}
