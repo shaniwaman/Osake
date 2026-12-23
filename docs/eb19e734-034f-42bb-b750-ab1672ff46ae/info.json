@@ -1,0 +1,41 @@
+{
+    "id": "eb19e734-034f-42bb-b750-ab1672ff46ae",
+    "brand": "彩華　冬吟醸",
+    "rating": 3.5,
+    "date": "2026-12-24",
+    "sweetnessDryness": -0.20493030548095703,
+    "richnessLightness": 0.21828734874725342,
+    "fruity": 1,
+    "sweetness": -2,
+    "place": "",
+    "comment": "",
+    "category": "Sake",
+    "subCategory": "大吟醸",
+    "origin": "",
+    "alcoholPercent": 17.0,
+    "volumeMl": 720,
+    "images": [
+        "eb19e734-034f-42bb-b750-ab1672ff46ae_0.jpg",
+        "eb19e734-034f-42bb-b750-ab1672ff46ae_1.jpg",
+        "eb19e734-034f-42bb-b750-ab1672ff46ae_2.jpg"
+    ],
+    "janCode": "4978526005594",
+    "ecItems": [
+        {
+            "provider": "Rakuten",
+            "price": 1595,
+            "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rtxqo.euhkm47e.g00rtxqo.euhknfc0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkunizakari%2F10000433%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkunizakari%2Fi%2F10000690%2F&rafcid=wsc_i_is_f3345557-b8cd-4450-b856-3a4f1929fdf0",
+            "iconUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/kunizakari/cabinet/03530656/sam/nihonshu/saika_fuyu_main.jpg?_ex=128x128"
+        },
+        {
+            "provider": "Amazon",
+            "price": 0,
+            "productUrl": "https://www.amazon.co.jp/s?k=4978526005594&tag=sotafactory-22",
+            "iconUrl": ""
+        }
+    ],
+    "createdAt": "2026-12-23T21:34:24Z",
+    "updatedAt": "2026-12-23T21:38:04Z",
+    "deleted": false,
+    "deletedAt": ""
+}
