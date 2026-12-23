@@ -1,0 +1,35 @@
+{
+    "id": "cff8d42d-a3f7-4cc4-9806-6149e76ec8e6",
+    "brand": "勲碧　純米無濾過生原酒",
+    "rating": 4.0,
+    "date": "2026-12-24",
+    "sweetnessDryness": 0.0,
+    "richnessLightness": 0.0,
+    "fruity": 2,
+    "sweetness": -2,
+    "place": "",
+    "comment": "",
+    "category": "Sake",
+    "subCategory": "純米吟醸",
+    "origin": "",
+    "alcoholPercent": 18.5,
+    "volumeMl": 720,
+    "images": [
+        "cff8d42d-a3f7-4cc4-9806-6149e76ec8e6_0.jpg",
+        "cff8d42d-a3f7-4cc4-9806-6149e76ec8e6_1.jpg",
+        "cff8d42d-a3f7-4cc4-9806-6149e76ec8e6_2.jpg"
+    ],
+    "janCode": "4937287134288",
+    "ecItems": [
+        {
+            "provider": "Amazon",
+            "price": 0,
+            "productUrl": "https://www.amazon.co.jp/s?k=4937287134288&tag=sotafactory-22",
+            "iconUrl": ""
+        }
+    ],
+    "createdAt": "2026-12-23T21:40:53Z",
+    "updatedAt": "2026-12-23T21:40:53Z",
+    "deleted": false,
+    "deletedAt": ""
+}
