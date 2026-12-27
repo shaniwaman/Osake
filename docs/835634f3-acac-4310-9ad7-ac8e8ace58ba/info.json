@@ -1,0 +1,47 @@
+{
+    "id": "835634f3-acac-4310-9ad7-ac8e8ace58ba",
+    "brand": "宗政 純米吟醸 720ml 宗政酒造 佐賀県 日本酒 お酒 ギフト プレゼント お歳暮 年末年始 手土産 ご挨拶",
+    "rating": 4.0,
+    "date": "2026-12-27",
+    "sweetnessDryness": 0.21412599086761475,
+    "richnessLightness": 0.04070568084716797,
+    "fruity": 1,
+    "sweetness": 2,
+    "place": "",
+    "comment": "",
+    "category": "Sake",
+    "subCategory": "純米吟醸",
+    "origin": "",
+    "alcoholPercent": 15.0,
+    "volumeMl": 720,
+    "images": [
+        "835634f3-acac-4310-9ad7-ac8e8ace58ba_0.jpg",
+        "835634f3-acac-4310-9ad7-ac8e8ace58ba_1.jpg",
+        "835634f3-acac-4310-9ad7-ac8e8ace58ba_2.jpg"
+    ],
+    "janCode": "4963194117441",
+    "ecItems": [
+        {
+            "provider": "Rakuten",
+            "price": 1623,
+            "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rh4bo.euhkm9b9.g00rh4bo.euhkn19e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmasaya%2F77012778%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmasaya%2Fi%2F10005656%2F&rafcid=wsc_i_is_f3345557-b8cd-4450-b856-3a4f1929fdf0",
+            "iconUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/masaya/cabinet/cho/niho/012778.jpg?_ex=128x128"
+        },
+        {
+            "provider": "Yahoo",
+            "price": 1648,
+            "productUrl": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3782914&pid=892716091&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-shindobad%2Fmunemasa-jungin72.html",
+            "iconUrl": "https://item-shopping.c.yimg.jp/i/j/sake-shindobad_munemasa-jungin72"
+        },
+        {
+            "provider": "Amazon",
+            "price": 0,
+            "productUrl": "https://www.amazon.co.jp/s?k=4963194117441&tag=sotafactory-22",
+            "iconUrl": ""
+        }
+    ],
+    "createdAt": "2026-12-27T09:46:03Z",
+    "updatedAt": "2026-12-27T09:46:03Z",
+    "deleted": false,
+    "deletedAt": ""
+}
