@@ -1288,6 +1288,20 @@
             "thumb": "cff8d42d-a3f7-4cc4-9806-6149e76ec8e6_0.jpg",
             "updatedAt": "2026-12-23T21:40:53Z",
             "deleted": false
+        },
+        {
+            "id": "835634f3-acac-4310-9ad7-ac8e8ace58ba",
+            "brand": "宗政 純米吟醸 720ml 宗政酒造 佐賀県 日本酒 お酒 ギフト プレゼント お歳暮 年末年始 手土産 ご挨拶",
+            "rating": 4.0,
+            "date": "2026-12-27",
+            "category": "Sake",
+            "sweetnessDryness": 0.21412599086761475,
+            "richnessLightness": 0.04070568084716797,
+            "fruity": 1,
+            "sweetness": 2,
+            "thumb": "835634f3-acac-4310-9ad7-ac8e8ace58ba_0.jpg",
+            "updatedAt": "2026-12-27T09:46:03Z",
+            "deleted": false
         }
     ],
     "purged": [
