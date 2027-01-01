@@ -1344,6 +1344,20 @@
             "thumb": "db04be33-b0d1-477e-91bf-e8a2a49e9e85_0.jpg",
             "updatedAt": "2027-01-01T13:27:02Z",
             "deleted": false
+        },
+        {
+            "id": "2eb339fb-a77a-4464-aaaf-cf0bb5c64543",
+            "brand": "たかちよ　にごり三昧",
+            "rating": 3.5,
+            "date": "2027-01-01",
+            "category": "Sake",
+            "sweetnessDryness": 0.35381150245666504,
+            "richnessLightness": 0.028131961822509766,
+            "fruity": 0,
+            "sweetness": 0,
+            "thumb": "2eb339fb-a77a-4464-aaaf-cf0bb5c64543_0.jpg",
+            "updatedAt": "2027-01-01T13:31:18Z",
+            "deleted": false
         }
     ],
     "purged": [
