@@ -1302,6 +1302,48 @@
             "thumb": "835634f3-acac-4310-9ad7-ac8e8ace58ba_0.jpg",
             "updatedAt": "2026-12-27T09:46:03Z",
             "deleted": false
+        },
+        {
+            "id": "3047bd03-27de-4759-aec6-1c2bb69a04fd",
+            "brand": "レ グラニティエール ルージュ 2024 ヴィノヴァリー 750ml 赤 よりどり6本から送料無料",
+            "rating": 3.0,
+            "date": "2027-01-01",
+            "category": "Wine",
+            "sweetnessDryness": -0.2347867488861084,
+            "richnessLightness": -0.30428504943847656,
+            "fruity": -1,
+            "sweetness": 1,
+            "thumb": "3047bd03-27de-4759-aec6-1c2bb69a04fd_0.jpg",
+            "updatedAt": "2027-01-01T13:23:40Z",
+            "deleted": false
+        },
+        {
+            "id": "eb6dc7c6-2b61-4bf9-a40d-340eca7568a1",
+            "brand": "送無 セット12 カーニヴォ カベルネソーヴィニョン 750ml×12本 赤ワイン 送料無料",
+            "rating": 3.0,
+            "date": "2027-01-01",
+            "category": "Wine",
+            "sweetnessDryness": -0.32755494117736816,
+            "richnessLightness": 0.3597038984298706,
+            "fruity": 0,
+            "sweetness": 0,
+            "thumb": "eb6dc7c6-2b61-4bf9-a40d-340eca7568a1_0.jpg",
+            "updatedAt": "2027-01-01T13:25:44Z",
+            "deleted": false
+        },
+        {
+            "id": "db04be33-b0d1-477e-91bf-e8a2a49e9e85",
+            "brand": "栄光冨士 純米大吟醸無濾過生原酒 「酒未来50」2026　1800ml（1本） 要冷蔵",
+            "rating": 4.5,
+            "date": "2027-01-01",
+            "category": "Sake",
+            "sweetnessDryness": 0.693961501121521,
+            "richnessLightness": 0.10849654674530029,
+            "fruity": 2,
+            "sweetness": 3,
+            "thumb": "db04be33-b0d1-477e-91bf-e8a2a49e9e85_0.jpg",
+            "updatedAt": "2027-01-01T13:27:02Z",
+            "deleted": false
         }
     ],
     "purged": [
