@@ -1,0 +1,47 @@
+{
+    "id": "db04be33-b0d1-477e-91bf-e8a2a49e9e85",
+    "brand": "栄光冨士 純米大吟醸無濾過生原酒 「酒未来50」2026　1800ml（1本） 要冷蔵",
+    "rating": 4.5,
+    "date": "2027-01-01",
+    "sweetnessDryness": 0.693961501121521,
+    "richnessLightness": 0.10849654674530029,
+    "fruity": 2,
+    "sweetness": 3,
+    "place": "かいえん　/ しゅせんどう",
+    "comment": "",
+    "category": "Sake",
+    "subCategory": "純米大吟醸",
+    "origin": "",
+    "alcoholPercent": 16.5,
+    "volumeMl": 1800,
+    "images": [
+        "db04be33-b0d1-477e-91bf-e8a2a49e9e85_0.jpg",
+        "db04be33-b0d1-477e-91bf-e8a2a49e9e85_1.jpg",
+        "db04be33-b0d1-477e-91bf-e8a2a49e9e85_2.jpg"
+    ],
+    "janCode": "4983852731222",
+    "ecItems": [
+        {
+            "provider": "Rakuten",
+            "price": 3960,
+            "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qr90o.euhkm3e3.g00qr90o.euhkn26e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fb-miyoshi%2Ffuji-sake-1800%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fb-miyoshi%2Fi%2F10002499%2F&rafcid=wsc_i_is_f3345557-b8cd-4450-b856-3a4f1929fdf0",
+            "iconUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/b-miyoshi/cabinet/fuji/new_main/fuji_sakemirai_1800x.jpg?_ex=128x128"
+        },
+        {
+            "provider": "Yahoo",
+            "price": 3960,
+            "productUrl": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3782914&pid=892716091&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmatsumotoya%2Fef-0044.html",
+            "iconUrl": "https://item-shopping.c.yimg.jp/i/j/matsumotoya_ef-0044"
+        },
+        {
+            "provider": "Amazon",
+            "price": 0,
+            "productUrl": "https://www.amazon.co.jp/s?k=4983852731222&tag=sotafactory-22",
+            "iconUrl": ""
+        }
+    ],
+    "createdAt": "2027-01-01T13:26:45Z",
+    "updatedAt": "2027-01-01T13:27:02Z",
+    "deleted": false,
+    "deletedAt": ""
+}
