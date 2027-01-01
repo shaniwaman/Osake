@@ -1,0 +1,47 @@
+{
+    "id": "eb6dc7c6-2b61-4bf9-a40d-340eca7568a1",
+    "brand": "送無 セット12 カーニヴォ カベルネソーヴィニョン 750ml×12本 赤ワイン 送料無料",
+    "rating": 3.0,
+    "date": "2027-01-01",
+    "sweetnessDryness": -0.32755494117736816,
+    "richnessLightness": 0.3597038984298706,
+    "fruity": 0,
+    "sweetness": 0,
+    "place": "",
+    "comment": "",
+    "category": "Wine",
+    "subCategory": "赤",
+    "origin": "",
+    "alcoholPercent": 0.0,
+    "volumeMl": 750,
+    "images": [
+        "eb6dc7c6-2b61-4bf9-a40d-340eca7568a1_0.jpg",
+        "eb6dc7c6-2b61-4bf9-a40d-340eca7568a1_1.jpg",
+        "eb6dc7c6-2b61-4bf9-a40d-340eca7568a1_2.jpg"
+    ],
+    "janCode": "4901777263222",
+    "ecItems": [
+        {
+            "provider": "Rakuten",
+            "price": 2500,
+            "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sm66o.euhkm9aa.g00sm66o.euhkn989/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkoshu-wine-kaido%2F17417480%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkoshu-wine-kaido%2Fi%2F10001976%2F&rafcid=wsc_i_is_f3345557-b8cd-4450-b856-3a4f1929fdf0",
+            "iconUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/koshu-wine-kaido/cabinet/winery/suntory/carnivorcabernet.jpg?_ex=128x128"
+        },
+        {
+            "provider": "Yahoo",
+            "price": 1980,
+            "productUrl": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3782914&pid=892716091&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-felicity%2F1-carnivor.html",
+            "iconUrl": "https://item-shopping.c.yimg.jp/i/j/e-felicity_1-carnivor"
+        },
+        {
+            "provider": "Amazon",
+            "price": 0,
+            "productUrl": "https://www.amazon.co.jp/s?k=4901777263222&tag=sotafactory-22",
+            "iconUrl": ""
+        }
+    ],
+    "createdAt": "2027-01-01T13:25:44Z",
+    "updatedAt": "2027-01-01T13:25:44Z",
+    "deleted": false,
+    "deletedAt": ""
+}
