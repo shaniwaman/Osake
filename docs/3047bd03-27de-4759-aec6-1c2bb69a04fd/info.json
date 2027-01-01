@@ -1,0 +1,47 @@
+{
+    "id": "3047bd03-27de-4759-aec6-1c2bb69a04fd",
+    "brand": "レ グラニティエール ルージュ 2024 ヴィノヴァリー 750ml 赤 よりどり6本から送料無料",
+    "rating": 3.0,
+    "date": "2027-01-01",
+    "sweetnessDryness": -0.2347867488861084,
+    "richnessLightness": -0.30428504943847656,
+    "fruity": -1,
+    "sweetness": 1,
+    "place": "",
+    "comment": "",
+    "category": "Wine",
+    "subCategory": "赤",
+    "origin": "",
+    "alcoholPercent": 12.0,
+    "volumeMl": 750,
+    "images": [
+        "3047bd03-27de-4759-aec6-1c2bb69a04fd_0.jpg",
+        "3047bd03-27de-4759-aec6-1c2bb69a04fd_1.jpg",
+        "3047bd03-27de-4759-aec6-1c2bb69a04fd_2.jpg"
+    ],
+    "janCode": "3272590049050",
+    "ecItems": [
+        {
+            "provider": "Rakuten",
+            "price": 1276,
+            "productUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pn5ho.euhkm440.g00pn5ho.euhkn9f2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftoscana%2F10076917%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftoscana%2Fi%2F10075418%2F&rafcid=wsc_i_is_f3345557-b8cd-4450-b856-3a4f1929fdf0",
+            "iconUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/toscana/cabinet/w_vt040/10076917-n.jpg?_ex=128x128"
+        },
+        {
+            "provider": "Yahoo",
+            "price": 1276,
+            "productUrl": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3782914&pid=892716091&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftuscany%2F3272590049050-24.html",
+            "iconUrl": "https://item-shopping.c.yimg.jp/i/j/tuscany_3272590049050-24"
+        },
+        {
+            "provider": "Amazon",
+            "price": 0,
+            "productUrl": "https://www.amazon.co.jp/s?k=3272590049050&tag=sotafactory-22",
+            "iconUrl": ""
+        }
+    ],
+    "createdAt": "2027-01-01T13:23:40Z",
+    "updatedAt": "2027-01-01T13:23:40Z",
+    "deleted": false,
+    "deletedAt": ""
+}
